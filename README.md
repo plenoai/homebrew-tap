@@ -1,8 +1,9 @@
 # homebrew-tap
 
-Homebrew tap for [pleno-dlp](https://github.com/plenoai/pleno-dlp).
-Formulae are published automatically by GoReleaser on tag push.
+This tap for [pleno-dlp](https://github.com/plenoai/pleno-dlp) is retired. It
+stopped at v0.67.4 and receives no new releases. Install a current release
+with [aqua](https://github.com/plenoai/pleno-dlp/blob/main/docs/dogfooding.md) or Go:
 
 ```sh
-brew install plenoai/tap/pleno-dlp
+go install github.com/plenoai/pleno-dlp/cmd/pleno-dlp@latest
 ```
